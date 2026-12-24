@@ -1,8 +1,11 @@
-# Exclude patient datasets, generated artifacts, models, and unreviewed notebooks.
+# Exclude patient datasets and generated artifacts; keep notebooks without outputs.
 /Data/**
 !/Data/Reference/
 /Data/Reference/**
 !/Data/Reference/symptomes_reference.csv
 !/Data/Reference/questions_questionnaire.csv
 /Notebook/
+!/Notebook/
+!/Notebook/**/*.ipynb
+**/.ipynb_checkpoints/
 /Sandbox/dataset_mission_jour2.csv
