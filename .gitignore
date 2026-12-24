@@ -1,0 +1,8 @@
+# Exclude patient datasets, generated artifacts, models, and unreviewed notebooks.
+/Data/**
+!/Data/Reference/
+/Data/Reference/**
+!/Data/Reference/symptomes_reference.csv
+!/Data/Reference/questions_questionnaire.csv
+/Notebook/
+/Sandbox/dataset_mission_jour2.csv

@@ -1,0 +1,50 @@
+﻿id_question,variable,question_fr,type_reponse
+1,fievre,Avez-vous : fièvre (> 38°c) ?,oui/non
+2,frissons,Avez-vous : frissons / tremblements ?,oui/non
+3,maux_tete,Avez-vous : maux de tête ?,oui/non
+4,courbatures,Avez-vous : douleurs musculaires / articulaires ?,oui/non
+5,fatigue,Avez-vous : fatigue intense ?,oui/non
+6,vomissements,Avez-vous : vomissements ?,oui/non
+7,nausees,Avez-vous : nausées ?,oui/non
+8,diarrhee,Avez-vous : diarrhée ?,oui/non
+9,diarrhee_aqueuse,Avez-vous : diarrhée aqueuse abondante ?,oui/non
+10,douleur_abdominale,Avez-vous : douleur abdominale ?,oui/non
+11,perte_appetit,Avez-vous : perte d'appétit ?,oui/non
+12,douleur_thoracique,Avez-vous : douleur thoracique (oppression) ?,oui/non
+13,douleur_bras_machoire,Avez-vous : douleur bras gauche / mâchoire ?,oui/non
+14,essoufflement,Avez-vous : essoufflement ?,oui/non
+15,palpitations,Avez-vous : palpitations ?,oui/non
+16,sueurs_froides,Avez-vous : sueurs froides ?,oui/non
+17,yeux_jaunes,Avez-vous : yeux/peau jaunes ?,oui/non
+18,urines_foncees,Avez-vous : urines foncées ?,oui/non
+19,selles_pales,Avez-vous : selles décolorées ?,oui/non
+20,soif_excessive,Avez-vous : soif excessive ?,oui/non
+21,urines_frequentes,Avez-vous : urines fréquentes ?,oui/non
+22,vision_floue,Avez-vous : vision floue ?,oui/non
+23,perte_poids,Avez-vous : perte de poids ?,oui/non
+24,saignement_visible,Avez-vous : saignement visible abondant ?,oui/non
+25,pâleur,Avez-vous : pâleur ?,oui/non
+26,vertiges,Avez-vous : vertiges / malaise ?,oui/non
+27,pouls_rapide,Avez-vous : pouls rapide ?,oui/non
+28,toux,Avez-vous : toux ?,oui/non
+29,toux_plus_2sem,Avez-vous : toux > 2 semaines ?,oui/non
+30,sueurs_nocturnes,Avez-vous : sueurs nocturnes ?,oui/non
+31,raideur_nuque,Avez-vous : raideur de la nuque ?,oui/non
+32,photophobie,Avez-vous : gêne à la lumière ?,oui/non
+33,confusion,Avez-vous : confusion / somnolence ?,oui/non
+34,paralysie_faiblesse,Avez-vous : faiblesse/paralysie d'un côté ?,oui/non
+35,douleur_miction,Avez-vous : douleur en urinant ?,oui/non
+36,douleur_dos,Avez-vous : douleur lombaire ?,oui/non
+37,deshydratation,Avez-vous : signes de déshydratation ?,oui/non
+38,nez_bouche,Avez-vous : nez qui coule / mal de gorge ?,oui/non
+39,age,Quel est votre âge ?,nombre
+40,sexe,Sexe (F/M) ?,choix
+41,region,Dans quelle région vivez-vous ?,choix
+42,duree_jours,Depuis combien de jours ?,nombre
+43,temperature_c,Température mesurée (si connue) ?,nombre
+44,moustiquaire,Dormez-vous sous moustiquaire ?,oui/non
+45,eau_potable,Avez-vous accès à l'eau potable ?,oui/non
+46,antecedent_diabete,Antécédent de diabète ?,oui/non
+47,antecedent_hta,Antécédent d'hypertension ?,oui/non
+48,fumeur,Fumez-vous ?,oui/non
+49,enceinte,Êtes-vous enceinte ?,oui/non
